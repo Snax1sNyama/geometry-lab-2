@@ -1,0 +1,12 @@
+# Compiled and temporary files
+*.exe
+*.o
+*.obj
+
+# Generated frames
+*.ppm
+frames_*/
+palette.png
+
+# Misc
+*.log
